@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню ресторана французской кухни в Москве — Maison Lumière</title>
+  <meta name="description" content="Меню Maison Lumière: луковый суп гратене, фуа-гра террин, утиная грудка магре, крем-брюле и вина Шампани, Бургундии, Луары и Роны.">
+  <meta name="theme-color" content="#0b0a08">
+  <link rel="canonical" href="https://maison-lumiere.ru/menu.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maison Lumière">
+  <meta property="og:url" content="https://maison-lumiere.ru/menu.html">
+  <meta property="og:title" content="Меню — Maison Lumière">
+  <meta property="og:description" content="Закуски, основные блюда, десерты и вина: гастрономическая карта Maison Lumière.">
+  <meta property="og:image" content="https://maison-lumiere.ru/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ресторан Maison Lumière — французская кухня">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:image" content="https://maison-lumiere.ru/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Ресторан Maison Lumière">
+  <meta name="twitter:title" content="Меню — Maison Lumière">
+  <meta name="twitter:description" content="Закуски, основные блюда, десерты и вина: гастрономическая карта Maison Lumière.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b0a08'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23c8a45d' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1920&auto=format&fit=crop" imagesrcset="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1080&auto=format&fit=crop 1080w, https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1920&auto=format&fit=crop 1920w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript>
+    <style>
+      .preloader{display:none}
+      body{overflow:auto !important}
+      .reveal,.fade-up,.page-hero__title .line > span{opacity:1 !important;transform:none !important}
+      /* Без JS показываем всё меню целиком */
+      .tabs{display:none}
+      .menu-panel{display:grid !important; grid-template-columns:repeat(2, minmax(0,1fr)); gap:0 clamp(2.5rem,5vw,5rem)}
+    </style>
+  </noscript>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__word">
+        <i style="--i:0">M</i><i style="--i:1">A</i><i style="--i:2">I</i><i style="--i:3">S</i><i style="--i:4">O</i><i style="--i:5">N</i>
+      </span>
+      <span class="preloader__sub">Lumière · Paris · Moscow</span>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="/" class="logo" data-cursor aria-label="Maison Lumière — на главную">Maison <em>Lumière</em></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="/" class="nav__link" data-cursor>Главная</a>
+        <a href="about.html" class="nav__link" data-cursor>О нас</a>
+        <a href="menu.html" class="nav__link is-current" data-cursor aria-current="page">Меню</a>
+        <a href="tel:+74951234567" class="nav__phone" data-cursor>+7 (495) 123-45-67</a>
+        <a href="reserve.html" class="btn btn--gold btn--small nav__btn"><span>Забронировать</span></a>
+      </nav>
+      <a class="header__call" href="tel:+74951234567" aria-label="Позвонить в ресторан" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Меню">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="/" class="mobile-menu__link" style="--m:0">Главная</a>
+      <a href="about.html" class="mobile-menu__link" style="--m:1">О нас</a>
+      <a href="menu.html" class="mobile-menu__link" style="--m:2">Меню</a>
+      <a href="reserve.html" class="mobile-menu__link mobile-menu__link--accent" style="--m:3">Забронировать стол</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+      <p>ул. Пречистенка, 12 · Москва</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Шапка страницы -->
+    <section class="hero hero--page">
+      <div class="hero__bg hero__bg--dim" data-parallax="0.15">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1920&auto=format&fit=crop"
+             srcset="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1080&auto=format&fit=crop 1080w,
+                     https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=1920&auto=format&fit=crop 1920w"
+             sizes="100vw"
+             width="1920" height="1280"
+             decoding="async" fetchpriority="high"
+             alt="Авторское блюдо французской кухни">
+      </div>
+      <div class="container hero__content page-hero__content">
+        <p class="hero__tag fade-up" style="--fd:.9s"><a href="/">Главная</a> · Меню</p>
+        <h1 class="page-hero__title">
+          <span class="line"><span>Гастрономическая</span></span>
+          <span class="line line--italic"><span>карта</span></span>
+        </h1>
+        <p class="hero__text fade-up" style="--fd:1.05s">Сезонное меню от шефа Анри Дюбуа. Цены указаны в рублях, винная карта — за бокал 150 мл.</p>
+      </div>
+    </section>
+
+    <!-- МЕНЮ -->
+    <section class="menu section" id="menu">
+      <div class="container">
+        <div class="tabs reveal" role="tablist" aria-label="Категории меню">
+          <button class="tab is-active" data-tab="starters" role="tab" aria-selected="true" id="tab-starters" aria-controls="starters" data-cursor>Закуски</button>
+          <button class="tab" data-tab="mains" role="tab" aria-selected="false" id="tab-mains" aria-controls="mains" tabindex="-1" data-cursor>Основные блюда</button>
+          <button class="tab" data-tab="desserts" role="tab" aria-selected="false" id="tab-desserts" aria-controls="desserts" tabindex="-1" data-cursor>Десерты</button>
+          <button class="tab" data-tab="wines" role="tab" aria-selected="false" id="tab-wines" aria-controls="wines" tabindex="-1" data-cursor>Вина</button>
+        </div>
+
+        <div class="menu-panel is-active" id="starters" role="tabpanel" aria-labelledby="tab-starters">
+          <h2 class="visually-hidden">Закуски</h2>
+          <article class="dish" style="--i:0">
+            <div class="dish__head">
+              <h3 class="dish__name">Луковый суп гратене</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">780 ₽</span>
+            </div>
+            <p class="dish__desc">Классический суп на говяжьем бульоне, грюйер, багет</p>
+          </article>
+          <article class="dish" style="--i:1">
+            <div class="dish__head">
+              <h3 class="dish__name">Фуа-гра террин <span class="dish__tag">Хит</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 650 ₽</span>
+            </div>
+            <p class="dish__desc">Инжирный конфитюр, тост из бриоши, бальзамик</p>
+          </article>
+          <article class="dish" style="--i:2">
+            <div class="dish__head">
+              <h3 class="dish__name">Тартар из голубого тунца</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 240 ₽</span>
+            </div>
+            <p class="dish__desc">Авокадо, цитрусовая заправка, икра летучей рыбы</p>
+          </article>
+          <article class="dish" style="--i:3">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Huîtres Fines de Claire</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 450 ₽</span>
+            </div>
+            <p class="dish__desc">Marennes-Oléron, лимон, соус миньонетт · 3 шт</p>
+          </article>
+          <article class="dish" style="--i:4">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Escargots de Bourgogne</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">980 ₽</span>
+            </div>
+            <p class="dish__desc">Улитки в чесночном масле с петрушкой · 6 шт</p>
+          </article>
+          <article class="dish" style="--i:5">
+            <div class="dish__head">
+              <h3 class="dish__name">Салат с козьим сыром</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">720 ₽</span>
+            </div>
+            <p class="dish__desc">Тёплый шевр, медовая заправка, грецкий орех, эндивий</p>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="mains" role="tabpanel" aria-labelledby="tab-mains" hidden>
+          <h2 class="visually-hidden">Основные блюда</h2>
+          <article class="dish" style="--i:0">
+            <div class="dish__head">
+              <h3 class="dish__name">Утиная грудка магре <span class="dish__tag">Хит</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">2 100 ₽</span>
+            </div>
+            <p class="dish__desc">Пюре из сельдерея, соус из чёрной смородины</p>
+          </article>
+          <article class="dish" style="--i:1">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Bœuf Bourguignon</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 750 ₽</span>
+            </div>
+            <p class="dish__desc">Говядина, томлёная в красном вине, жемчужный лук, шампиньоны</p>
+          </article>
+          <article class="dish" style="--i:2">
+            <div class="dish__head">
+              <h3 class="dish__name">Судак по-нормандски</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 850 ₽</span>
+            </div>
+            <p class="dish__desc">Нормандский сидр, сливочное масло, мидии, укроп</p>
+          </article>
+          <article class="dish" style="--i:3">
+            <div class="dish__head">
+              <h3 class="dish__name">Ризотто с чёрным трюфелем</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 950 ₽</span>
+            </div>
+            <p class="dish__desc">Карнароли, выдержанный пармезан, трюфельное масло</p>
+          </article>
+          <article class="dish" style="--i:4">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Coq au Vin</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 620 ₽</span>
+            </div>
+            <p class="dish__desc">Петух в красном бургундском, бекон, жемчужный лук</p>
+          </article>
+          <article class="dish" style="--i:5">
+            <div class="dish__head">
+              <h3 class="dish__name">Рататуй провансаль</h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 350 ₽</span>
+            </div>
+            <p class="dish__desc">Овощи, прованские травы, томатный конфит</p>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="desserts" role="tabpanel" aria-labelledby="tab-desserts" hidden>
+          <h2 class="visually-hidden">Десерты</h2>
+          <article class="dish" style="--i:0">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Crème Brûlée</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">650 ₽</span>
+            </div>
+            <p class="dish__desc">Ваниль Бурбон, хрустящая карамельная корочка</p>
+          </article>
+          <article class="dish" style="--i:1">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Mille-feuille</span> <span class="dish__tag">Новинка</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">720 ₽</span>
+            </div>
+            <p class="dish__desc">Ванильный крем, свежие ягоды, листы слоёного теста</p>
+          </article>
+          <article class="dish" style="--i:2">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Fondant au Chocolat</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">690 ₽</span>
+            </div>
+            <p class="dish__desc">Фондан с жидким шоколадным сердцем, солёная карамель, мороженое</p>
+          </article>
+          <article class="dish" style="--i:3">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Tarte Tatin</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">640 ₽</span>
+            </div>
+            <p class="dish__desc">Карамелизованное яблоко, тесто, крем-фреш</p>
+          </article>
+        </div>
+
+        <div class="menu-panel" id="wines" role="tabpanel" aria-labelledby="tab-wines" hidden>
+          <h2 class="visually-hidden">Вина</h2>
+          <article class="dish" style="--i:0">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Champagne Brut Réserve</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 400 ₽</span>
+            </div>
+            <p class="dish__desc">Шампань, Франция · за бокал 150 мл</p>
+          </article>
+          <article class="dish" style="--i:1">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Chablis Premier Cru</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 150 ₽</span>
+            </div>
+            <p class="dish__desc">Бургундия, Шардоне · за бокал 150 мл</p>
+          </article>
+          <article class="dish" style="--i:2">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Sancerre «Le Baron»</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">1 050 ₽</span>
+            </div>
+            <p class="dish__desc">Долина Луары, Совиньон Блан · за бокал 150 мл</p>
+          </article>
+          <article class="dish" style="--i:3">
+            <div class="dish__head">
+              <h3 class="dish__name"><span lang="fr">Côtes du Rhône Réserve</span></h3>
+              <span class="dish__dots" aria-hidden="true"></span>
+              <span class="dish__price">850 ₽</span>
+            </div>
+            <p class="dish__desc">Рона, Гренаш &amp; Сира · за бокал 150 мл</p>
+          </article>
+        </div>
+
+        <div class="cards-more cards-more--center reveal">
+          <p class="muted">Есть аллергии или предпочтения? Повар адаптирует блюдо — напишите в комментарии при бронировании.</p>
+          <a href="reserve.html" class="btn btn--gold" data-cursor><span>Забронировать стол</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo footer__logo" data-cursor>Maison <em>Lumière</em></a>
+        <nav class="footer__nav" aria-label="Навигация в футере">
+          <a href="/" data-cursor>Главная</a>
+          <a href="about.html" data-cursor>О нас</a>
+          <a href="menu.html" data-cursor>Меню</a>
+          <a href="reserve.html" data-cursor>Бронирование</a>
+        </nav>
+        <div class="socials">
+          <a href="https://instagram.com/maisonlumiere.msk" target="_blank" rel="noopener" aria-label="Instagram Maison Lumière (в новой вкладке)" data-cursor>IG</a>
+          <a href="https://t.me/maisonlumiere" target="_blank" rel="noopener" aria-label="Telegram Maison Lumière (в новой вкладке)" data-cursor>TG</a>
+          <a href="https://vk.com/maisonlumiere" target="_blank" rel="noopener" aria-label="VK Maison Lumière (в новой вкладке)" data-cursor>VK</a>
+        </div>
+      </div>
+      <div class="footer__big" aria-hidden="true">Maison&nbsp;Lumière</div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Maison Lumière · <a href="privacy.html" data-cursor>Политика конфиденциальности</a></p>
+        <p>Сделано с любовью к Франции</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://maison-lumiere.ru/#restaurant",
+    "name": "Maison Lumière",
+    "url": "https://maison-lumiere.ru/",
+    "image": "https://maison-lumiere.ru/img/og-cover.jpg",
+    "telephone": "+74951234567",
+    "email": "bonjour@maison-lumiere.ru",
+    "priceRange": "₽₽₽",
+    "servesCuisine": ["French", "Французская"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Пречистенка, 12",
+      "addressLocality": "Москва",
+      "postalCode": "119034",
+      "addressCountry": "RU"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 55.7379, "longitude": 37.6015 },
+    "sameAs": [
+      "https://instagram.com/maisonlumiere.msk",
+      "https://t.me/maisonlumiere",
+      "https://vk.com/maisonlumiere"
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "12:00",
+      "closes": "23:30"
+    }],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Гастрономическая карта",
+      "url": "https://maison-lumiere.ru/menu.html",
+      "hasMenuSection": [
+        { "@type": "MenuSection", "name": "Закуски", "url": "https://maison-lumiere.ru/menu.html#starters",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Луковый суп гратене", "description": "Классический суп на говяжьем бульоне, грюйер, багет",
+              "offers": { "@type": "Offer", "price": "780", "priceCurrency": "RUB" } },
+            { "@type": "MenuItem", "name": "Фуа-гра террин", "description": "Инжирный конфитюр, тост из бриоши, бальзамик",
+              "offers": { "@type": "Offer", "price": "1650", "priceCurrency": "RUB" } }
+          ] },
+        { "@type": "MenuSection", "name": "Основные блюда", "url": "https://maison-lumiere.ru/menu.html#mains",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Утиная грудка магре", "description": "Пюре из сельдерея, соус из чёрной смородины",
+              "offers": { "@type": "Offer", "price": "2100", "priceCurrency": "RUB" } },
+            { "@type": "MenuItem", "name": "Ризотто с чёрным трюфелем", "description": "Карнароли, выдержанный пармезан, трюфельное масло",
+              "offers": { "@type": "Offer", "price": "1950", "priceCurrency": "RUB" } }
+          ] },
+        { "@type": "MenuSection", "name": "Десерты", "url": "https://maison-lumiere.ru/menu.html#desserts",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Crème Brûlée", "description": "Ваниль Бурбон, хрустящая карамельная корочка",
+              "offers": { "@type": "Offer", "price": "650", "priceCurrency": "RUB" } },
+            { "@type": "MenuItem", "name": "Tarte Tatin", "description": "Карамелизованное яблоко, тесто, крем-фреш",
+              "offers": { "@type": "Offer", "price": "640", "priceCurrency": "RUB" } }
+          ] },
+        { "@type": "MenuSection", "name": "Вина", "url": "https://maison-lumiere.ru/menu.html#wines",
+          "hasMenuItem": [
+            { "@type": "MenuItem", "name": "Champagne Brut Réserve", "description": "Шампань, Франция · бокал 150 мл",
+              "offers": { "@type": "Offer", "price": "1400", "priceCurrency": "RUB" } },
+            { "@type": "MenuItem", "name": "Chablis Premier Cru", "description": "Бургундия, Шардоне · бокал 150 мл",
+              "offers": { "@type": "Offer", "price": "1150", "priceCurrency": "RUB" } }
+          ] }
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Главная", "item": "https://maison-lumiere.ru/" },
+      { "@type": "ListItem", "position": 2, "name": "Меню", "item": "https://maison-lumiere.ru/menu.html" }
+    ]
+  }
+  </script>
+  </body>
+</html>

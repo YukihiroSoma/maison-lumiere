@@ -1,0 +1,17 @@
+{
+  "name": "maison-lumiere",
+  "version": "1.0.0",
+  "description": "Сайт ресторана французской кухни Maison Lumière: фронтенд + ноль-зависимый Node.js бэкенд",
+  "private": true,
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node --watch server/server.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "playwright": "^1.62.1"
+  }
+}

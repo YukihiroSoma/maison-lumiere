@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Lumière — ресторан французской кухни в Москве</title>
+  <meta name="description" content="Maison Lumière — ресторан французской кухни в Москве. Авторское меню, винная карта из 64 позиций, атмосфера Парижа. Бронирование стола онлайн.">
+  <meta name="theme-color" content="#0b0a08">
+  <link rel="canonical" href="https://maison-lumiere.ru/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Maison Lumière">
+  <meta property="og:url" content="https://maison-lumiere.ru/">
+  <meta property="og:title" content="Maison Lumière — ресторан французской кухни в Москве">
+  <meta property="og:description" content="Гастрономия уровня гидов Мишлен: авторские блюда, винная карта, сервис. Москва, ул. Пречистенка, 12.">
+  <meta property="og:image" content="https://maison-lumiere.ru/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ресторан Maison Lumière — французская кухня">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:image" content="https://maison-lumiere.ru/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Ресторан Maison Lumière">
+  <meta name="twitter:title" content="Maison Lumière — ресторан французской кухни в Москве">
+  <meta name="twitter:description" content="Гастрономия уровня гидов Мишлен: авторские блюда, винная карта, сервис. Москва, ул. Пречистенка, 12.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b0a08'/%3E%3Ctext x='50' y='70' font-size='58' text-anchor='middle' fill='%23c8a45d' font-family='Georgia'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="/img/icon-180.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop" imagesrcset="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1080&auto=format&fit=crop 1080w, https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop 1920w" imagesizes="100vw">
+  <link rel="stylesheet" href="css/style.css">
+  <noscript>
+    <style>
+      .preloader{display:none}
+      body{overflow:auto !important}
+      .reveal,.fade-up,.hero__title .line > span{opacity:1 !important;transform:none !important}
+    </style>
+  </noscript>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- Зерно плёнки -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Пропуск к содержимому -->
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Кастомный курсор -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Прелоадер -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__word">
+        <i style="--i:0">M</i><i style="--i:1">A</i><i style="--i:2">I</i><i style="--i:3">S</i><i style="--i:4">O</i><i style="--i:5">N</i>
+      </span>
+      <span class="preloader__sub">Lumière · Paris · Moscow</span>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="/" class="logo" data-cursor aria-label="Maison Lumière — на главную">Maison <em>Lumière</em></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="/" class="nav__link is-current" data-cursor aria-current="page">Главная</a>
+        <a href="about.html" class="nav__link" data-cursor>О нас</a>
+        <a href="menu.html" class="nav__link" data-cursor>Меню</a>
+        <a href="tel:+74951234567" class="nav__phone" data-cursor>+7 (495) 123-45-67</a>
+        <a href="reserve.html" class="btn btn--gold btn--small nav__btn"><span>Забронировать</span></a>
+      </nav>
+      <a class="header__call" href="tel:+74951234567" aria-label="Позвонить в ресторан" data-cursor><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Меню">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="/" class="mobile-menu__link" style="--m:0">Главная</a>
+      <a href="about.html" class="mobile-menu__link" style="--m:1">О нас</a>
+      <a href="menu.html" class="mobile-menu__link" style="--m:2">Меню</a>
+      <a href="reserve.html" class="mobile-menu__link mobile-menu__link--accent" style="--m:3">Забронировать стол</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+      <p>ул. Пречистенка, 12 · Москва</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-parallax="0.18">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop" 
+             srcset="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1080&auto=format&fit=crop 1080w,
+                     https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1920&auto=format&fit=crop 1920w"
+             sizes="100vw"
+             width="1920" height="1280"
+             decoding="async" fetchpriority="high"
+             alt="Изысканная сервировка ресторана Maison Lumière">
+      </div>
+      <div class="container hero__content">
+        <p class="hero__tag fade-up" style="--fd:.9s">Ресторан французской кухни · Москва · Est. 2008</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Искусство</span></span>
+          <span class="line line--italic"><span>французской</span></span>
+          <span class="line"><span>кухни</span></span>
+        </h1>
+        <div class="hero__bottom">
+          <p class="hero__text fade-up" style="--fd:1s">Гастрономия на уровне гидов Мишлен: авторские блюда, винная карта из 64 позиций и сервис, к которому возвращаются.</p>
+          <div class="hero__cta fade-up" style="--fd:1.15s">
+            <a href="reserve.html" class="btn btn--gold" data-cursor><span>Забронировать стол</span></a>
+            <a href="menu.html" class="btn btn--ghost" data-cursor><span>Смотреть меню</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-hint fade-up" style="--fd:1.5s" aria-hidden="true">
+        <span>Листайте вниз</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group" lang="fr">
+          <span>Foie Gras</span><i>✦</i>
+          <span>Bœuf Bourguignon</span><i>✦</i>
+          <span>Crème Brûlée</span><i>✦</i>
+          <span>Coq au Vin</span><i>✦</i>
+          <span>Tarte Tatin</span><i>✦</i>
+          <span>Ratatouille</span><i>✦</i>
+          <span>Champagne</span><i>✦</i>
+        </div>
+        <div class="marquee__group" lang="fr">
+          <span>Foie Gras</span><i>✦</i>
+          <span>Bœuf Bourguignon</span><i>✦</i>
+          <span>Crème Brûlée</span><i>✦</i>
+          <span>Coq au Vin</span><i>✦</i>
+          <span>Tarte Tatin</span><i>✦</i>
+          <span>Ratatouille</span><i>✦</i>
+          <span>Champagne</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- О НАС (превью) -->
+    <section class="about section" id="about-preview">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <figure class="img-frame img-frame--arch" data-parallax="-0.05">
+              <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop"
+                   width="1200" height="1600"
+                   srcset="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=600&auto=format&fit=crop 600w,
+                           https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=900&auto=format&fit=crop 900w,
+                           https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200&auto=format&fit=crop 1200w"
+                   sizes="(min-width:1024px) 45vw, 92vw" alt="Интерьер зала Maison Lumière" loading="lazy" decoding="async">
+            </figure>
+            <figure class="img-frame img-frame--small" data-parallax="0.06">
+              <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=480&auto=format&fit=crop"
+                   srcset="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=300&auto=format&fit=crop 300w,
+                           https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?q=80&w=480&auto=format&fit=crop 480w"
+                   sizes="(min-width:1024px) 22vw, 44vw" width="900" height="900" alt="Открытая кухня ресторана" loading="lazy" decoding="async">
+            </figure>
+            <div class="badge-rotator" aria-hidden="true">
+              <svg viewBox="0 0 100 100" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <defs>
+                  <path id="circlePath" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/>
+                </defs>
+                <text><textPath xlink:href="#circlePath" href="#circlePath">FRENCH GASTRONOMY • MAISON LUMIÈRE • EST. 2008 •&#160;</textPath></text>
+              </svg>
+              <b>18</b>
+            </div>
+          </div>
+          <div class="about__body">
+            <p class="label reveal">О нас</p>
+            <h2 class="title reveal" data-delay="1">Кулинария как <em>высокое искусство</em></h2>
+            <p class="lead reveal" data-delay="2">Maison Lumière — это место, где классическая французская школа встречается с современными техниками.</p>
+            <p class="muted reveal" data-delay="3">Продукты с семейных ферм каждое утро, вино из собственного погреба и десерты, которые рождаются на глазах гостей у открытой кухни.</p>
+            <ul class="about__list reveal" data-delay="4">
+              <li>Открытая кухня и chef's table на 6 персон</li>
+              <li>Винный погреб с редкими бургундскими крю</li>
+              <li>Дегустационные сеты от шефа каждый четверг</li>
+            </ul>
+            <div class="about__more reveal" data-delay="5">
+              <a href="about.html" class="btn btn--ghost" data-cursor><span>Подробнее о нас</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ТВОРЕНИЯ ШЕФА -->
+    <section class="signature section" id="signature">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="label reveal">Визитные карточки</p>
+            <h2 class="title reveal" data-delay="1">Творения <em>шефа</em></h2>
+          </div>
+          <p class="section-note reveal" data-delay="2">Четыре блюда, ради которых возвращаются: баланс традиции французской школы и современных техник.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal" data-delay="0">
+            <a class="card__media" href="menu.html" data-cursor aria-label="Фуа-гра террин — перейти в меню">
+              <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=720&auto=format&fit=crop"
+                   srcset="https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=480&auto=format&fit=crop 480w,
+                           https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=720&auto=format&fit=crop 720w,
+                           https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=960&auto=format&fit=crop 960w"
+                   sizes="(min-width:1024px) 24vw, (min-width:560px) 44vw, 92vw"
+                   width="900" height="1200" alt="Фуа-гра террин с инжиром" loading="lazy" decoding="async">
+              <span class="card__num">01</span>
+            </a>
+            <h3>Фуа-гра террин</h3>
+            <p>Инжир, портвейн, тёплая бриошь</p>
+            <span class="card__price">1 650 ₽</span>
+          </article>
+          <article class="card reveal" data-delay="1">
+            <a class="card__media" href="menu.html" data-cursor aria-label="Утиная грудка магре — перейти в меню">
+              <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=720&auto=format&fit=crop"
+                   srcset="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=480&auto=format&fit=crop 480w,
+                           https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=720&auto=format&fit=crop 720w,
+                           https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=960&auto=format&fit=crop 960w"
+                   sizes="(min-width:1024px) 24vw, (min-width:560px) 44vw, 92vw"
+                   width="900" height="1200" alt="Утиная грудка магре" loading="lazy" decoding="async">
+              <span class="card__num">02</span>
+            </a>
+            <h3>Утиная грудка магре</h3>
+            <p>Пюре из сельдерея, чёрная смородина</p>
+            <span class="card__price">2 100 ₽</span>
+          </article>
+          <article class="card reveal" data-delay="2">
+            <a class="card__media" href="menu.html" data-cursor aria-label="Ризотто с чёрным трюфелем — перейти в меню">
+              <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=720&auto=format&fit=crop"
+                   srcset="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=480&auto=format&fit=crop 480w,
+                           https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=720&auto=format&fit=crop 720w,
+                           https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?q=80&w=960&auto=format&fit=crop 960w"
+                   sizes="(min-width:1024px) 24vw, (min-width:560px) 44vw, 92vw"
+                   width="900" height="1200" alt="Ризотто с чёрным трюфелем" loading="lazy" decoding="async">
+              <span class="card__num">03</span>
+            </a>
+            <h3>Ризотто с чёрным трюфелем</h3>
+            <p>Карнароли, пармезан, трюфельное масло</p>
+            <span class="card__price">1 950 ₽</span>
+          </article>
+          <article class="card reveal" data-delay="3">
+            <a class="card__media" href="menu.html" data-cursor aria-label="Крем-брюле — перейти в меню">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=720&auto=format&fit=crop"
+                   srcset="https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=480&auto=format&fit=crop 480w,
+                           https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=720&auto=format&fit=crop 720w,
+                           https://images.unsplash.com/photo-1488477181946-6428a0291777?q=80&w=960&auto=format&fit=crop 960w"
+                   sizes="(min-width:1024px) 24vw, (min-width:560px) 44vw, 92vw"
+                   width="900" height="1200" alt="Десерт крем-брюле с ягодами" loading="lazy" decoding="async">
+              <span class="card__num">04</span>
+            </a>
+            <h3>Крем-брюле</h3>
+            <p>Ваниль Бурбон, карамельная корочка</p>
+            <span class="card__price">650 ₽</span>
+          </article>
+        </div>
+        <div class="cards-more reveal">
+          <a href="menu.html" class="btn btn--ghost" data-cursor><span>Полное меню</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="reviews section--tight" id="reviews">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="label reveal">Отзывы гостей</p>
+            <h2 class="title reveal" data-delay="1">Что говорят <em>гости</em></h2>
+          </div>
+          <p class="section-note reveal" data-delay="2">Средняя оценка 4,9 из 5 — на основе 612 отзывов на Яндекс Картах и TripAdvisor.</p>
+        </div>
+        <div class="reviews__grid">
+          <figure class="review-card reveal" data-delay="0">
+            <span class="review-card__stars" aria-hidden="true">★★★★★</span>
+            <blockquote>Ужин здесь — как маленькая поездка в Париж. Утиная грудка идеальной прожарки, а сомелье подобрал вино так точно, что мы взяли бутылку домой.</blockquote>
+            <figcaption><b>Анна К.</b><span>Яндекс Карты · февраль 2026</span></figcaption>
+          </figure>
+          <figure class="review-card reveal" data-delay="1">
+            <span class="review-card__stars" aria-hidden="true">★★★★★</span>
+            <blockquote>Бронировали стол на годовщину — заранее позвонили, уточнили пожелания и приготовили десерт с надписью. Сервис уровня Парижа, без пафоса.</blockquote>
+            <figcaption><b>Дмитрий и Ольга</b><span>TripAdvisor · январь 2026</span></figcaption>
+          </figure>
+          <figure class="review-card reveal" data-delay="2">
+            <span class="review-card__stars" aria-hidden="true">★★★★★</span>
+            <blockquote>Хожу на дегустационные сеты каждый месяц. Шеф каждый раз удивляет: классика, которую ты знаешь, звучит по-новому. Луковый суп гратене — лучший в городе.</blockquote>
+            <figcaption><b>Мария С.</b><span>Яндекс Карты · март 2026</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section--tight">
+      <div class="container">
+        <div class="cta__inner reveal">
+          <p class="label">Вечер, который запомнится</p>
+          <h2 class="title">Забронируйте стол <em>уже сегодня</em></h2>
+          <p class="muted">Подтверждаем бронь за 15 минут · Отмена бесплатно за 3 часа</p>
+          <a href="reserve.html" class="btn btn--gold" data-cursor><span>Забронировать стол</span></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo footer__logo" data-cursor>Maison <em>Lumière</em></a>
+        <nav class="footer__nav" aria-label="Навигация в футере">
+          <a href="/" data-cursor>Главная</a>
+          <a href="about.html" data-cursor>О нас</a>
+          <a href="menu.html" data-cursor>Меню</a>
+          <a href="reserve.html" data-cursor>Бронирование</a>
+          <a href="#signature" data-cursor>Творения шефа</a>
+        </nav>
+        <div class="socials">
+          <a href="https://instagram.com/maisonlumiere.msk" target="_blank" rel="noopener" aria-label="Instagram Maison Lumière (в новой вкладке)" data-cursor>IG</a>
+          <a href="https://t.me/maisonlumiere" target="_blank" rel="noopener" aria-label="Telegram Maison Lumière (в новой вкладке)" data-cursor>TG</a>
+          <a href="https://vk.com/maisonlumiere" target="_blank" rel="noopener" aria-label="VK Maison Lumière (в новой вкладке)" data-cursor>VK</a>
+        </div>
+      </div>
+      <div class="footer__big" aria-hidden="true">Maison&nbsp;Lumière</div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Maison Lumière · <a href="privacy.html" data-cursor>Политика конфиденциальности</a></p>
+        <p>Сделано с любовью к Франции</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "@id": "https://maison-lumiere.ru/#restaurant",
+    "name": "Maison Lumière",
+    "url": "https://maison-lumiere.ru/",
+    "image": "https://maison-lumiere.ru/img/og-cover.jpg",
+    "telephone": "+74951234567",
+    "email": "bonjour@maison-lumiere.ru",
+    "priceRange": "₽₽₽",
+    "servesCuisine": ["French", "Французская"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Пречистенка, 12",
+      "addressLocality": "Москва",
+      "postalCode": "119034",
+      "addressCountry": "RU"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 55.7379, "longitude": 37.6015 },
+    "sameAs": [
+      "https://instagram.com/maisonlumiere.msk",
+      "https://t.me/maisonlumiere",
+      "https://vk.com/maisonlumiere"
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "12:00",
+      "closes": "23:30"
+    }]
+  }
+  </script>
+  </body>
+</html>
